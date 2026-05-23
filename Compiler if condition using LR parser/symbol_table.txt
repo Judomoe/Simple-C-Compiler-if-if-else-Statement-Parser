@@ -1,0 +1,7 @@
+a : int
+b : int
+g : int
+jk : float
+mm : sasa
+s : int
+z : int

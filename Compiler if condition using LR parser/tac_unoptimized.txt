@@ -1,0 +1,32 @@
+a = 3
+b = 4
+z = t0 = 2 * 3
+t1 = 1 + t0
+t2 = t1 + 4
+t2
+s = t3 = a + b
+t3
+jk = 66.7
+mm = t4 = 2 * 4
+t5 = 2 * t4
+t5
+ifFalse a > b goto L_else_6
+ifFalse 4 > 5 goto L_else_7
+s = 1
+s = 3
+goto L_endif_7
+L_else_7:
+s = 2
+L_endif_7:
+g = t8 = b + a
+t8
+s = t9 = a - b
+t9
+goto L_endif_6
+L_else_6:
+s = t10 = a * b
+t10
+L_endif_6:
+ifFalse z == 11 goto L_else_11
+s = 55
+L_else_11:

@@ -1,0 +1,6 @@
+--- Bison Parser Start ---
+Parse error: syntax error
+--- Bison Parser Finished ---
+Compilation failed.
+(Parser returned non-zero status.)
+(Semantic error flag was true.)

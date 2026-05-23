@@ -1,0 +1,117 @@
+[
+    {
+        "datatype": "int",
+        "type": "Declaration",
+        "variables": [
+            {
+                "init": "5",
+                "name": "x"
+            }
+        ]
+    },
+    {
+        "datatype": "int",
+        "type": "Declaration",
+        "variables": [
+            {
+                "init": "10",
+                "name": "y"
+            }
+        ]
+    },
+    {
+        "datatype": "int",
+        "type": "Declaration",
+        "variables": [
+            {
+                "name": "z"
+            }
+        ]
+    },
+    {
+        "datatype": "int",
+        "type": "Declaration",
+        "variables": [
+            {
+                "name": "g"
+            }
+        ]
+    },
+    {
+        "lhs": "g",
+        "rhs": [
+            "x",
+            "*",
+            "y"
+        ],
+        "type": "Assignment"
+    },
+    {
+        "condition": {
+            "lhs": "x",
+            "op": "<",
+            "rhs": "y"
+        },
+        "else": [
+            {
+                "lhs": "z",
+                "rhs": [
+                    "x",
+                    "-",
+                    "y"
+                ],
+                "type": "Assignment"
+            }
+        ],
+        "then": [
+            {
+                "datatype": "int",
+                "type": "Declaration",
+                "variables": [
+                    {
+                        "init": "4",
+                        "name": "h"
+                    }
+                ]
+            },
+            {
+                "condition": {
+                    "lhs": "x",
+                    "op": ">",
+                    "rhs": "6"
+                },
+                "else": [
+                    {
+                        "lhs": "x",
+                        "rhs": [
+                            "4"
+                        ],
+                        "type": "Assignment"
+                    }
+                ],
+                "then": [
+                    {
+                        "lhs": "z",
+                        "rhs": [
+                            "x",
+                            "+",
+                            "y"
+                        ],
+                        "type": "Assignment"
+                    }
+                ],
+                "type": "IfStatement"
+            },
+            {
+                "lhs": "z",
+                "rhs": [
+                    "x",
+                    "-",
+                    "3"
+                ],
+                "type": "Assignment"
+            }
+        ],
+        "type": "IfStatement"
+    }
+]

@@ -1,0 +1,5 @@
+g : int
+h : int
+x : int
+y : int
+z : int

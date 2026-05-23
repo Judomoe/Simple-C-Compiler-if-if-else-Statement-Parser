@@ -1,0 +1,20 @@
+x = 5
+y = 10
+t0 = x * y
+g = t0
+ifFalse x < y goto L_else_1
+h = 4
+ifFalse x > 6 goto L_else_2
+t3 = x + y
+z = t3
+goto L_endif_2
+L_else_2:
+x = 4
+L_endif_2:
+t4 = x - 3
+z = t4
+goto L_endif_1
+L_else_1:
+t5 = x - y
+z = t5
+L_endif_1:

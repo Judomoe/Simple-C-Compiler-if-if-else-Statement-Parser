@@ -1,0 +1,271 @@
+[
+    {
+        "type": "Declaration",
+        "variables": [
+            {
+                "init": {
+                    "type": "Number",
+                    "value": "3"
+                },
+                "name": "a"
+            },
+            {
+                "init": {
+                    "type": "Number",
+                    "value": "4"
+                },
+                "name": "b"
+            }
+        ]
+    },
+    {
+        "type": "Declaration",
+        "variables": [
+            {
+                "init": {
+                    "lhs": {
+                        "lhs": {
+                            "type": "Number",
+                            "value": "1"
+                        },
+                        "op": "+",
+                        "rhs": {
+                            "lhs": {
+                                "type": "Number",
+                                "value": "2"
+                            },
+                            "op": "*",
+                            "rhs": {
+                                "type": "Number",
+                                "value": "3"
+                            },
+                            "type": "BinaryExpr"
+                        },
+                        "type": "BinaryExpr"
+                    },
+                    "op": "+",
+                    "rhs": {
+                        "type": "Number",
+                        "value": "4"
+                    },
+                    "type": "BinaryExpr"
+                },
+                "name": "z"
+            }
+        ]
+    },
+    {
+        "type": "Declaration",
+        "variables": [
+            {
+                "init": {
+                    "lhs": {
+                        "type": "Identifier",
+                        "value": "a"
+                    },
+                    "op": "+",
+                    "rhs": {
+                        "type": "Identifier",
+                        "value": "b"
+                    },
+                    "type": "BinaryExpr"
+                },
+                "name": "s"
+            }
+        ]
+    },
+    {
+        "type": "Declaration",
+        "variables": [
+            {
+                "init": {
+                    "type": "Number",
+                    "value": "66.7"
+                },
+                "name": "jk"
+            }
+        ]
+    },
+    {
+        "type": "Declaration",
+        "variables": [
+            {
+                "init": {
+                    "lhs": {
+                        "type": "Number",
+                        "value": "2"
+                    },
+                    "op": "*",
+                    "rhs": {
+                        "lhs": {
+                            "type": "Number",
+                            "value": "2"
+                        },
+                        "op": "*",
+                        "rhs": {
+                            "type": "Number",
+                            "value": "4"
+                        },
+                        "type": "BinaryExpr"
+                    },
+                    "type": "BinaryExpr"
+                },
+                "name": "mm"
+            }
+        ]
+    },
+    {
+        "condition": {
+            "lhs": {
+                "type": "Identifier",
+                "value": "a"
+            },
+            "op": ">",
+            "rhs": {
+                "type": "Identifier",
+                "value": "b"
+            },
+            "type": "RelationalExpr"
+        },
+        "else": {
+            "statements": [
+                {
+                    "lhs": "s",
+                    "rhs": {
+                        "lhs": {
+                            "type": "Identifier",
+                            "value": "a"
+                        },
+                        "op": "*",
+                        "rhs": {
+                            "type": "Identifier",
+                            "value": "b"
+                        },
+                        "type": "BinaryExpr"
+                    },
+                    "type": "Assignment"
+                }
+            ],
+            "type": "Block"
+        },
+        "then": {
+            "statements": [
+                {
+                    "condition": {
+                        "lhs": {
+                            "type": "Number",
+                            "value": "4"
+                        },
+                        "op": ">",
+                        "rhs": {
+                            "type": "Number",
+                            "value": "5"
+                        },
+                        "type": "RelationalExpr"
+                    },
+                    "else": {
+                        "statements": [
+                            {
+                                "lhs": "s",
+                                "rhs": {
+                                    "type": "Number",
+                                    "value": "2"
+                                },
+                                "type": "Assignment"
+                            }
+                        ],
+                        "type": "Block"
+                    },
+                    "then": {
+                        "statements": [
+                            {
+                                "lhs": "s",
+                                "rhs": {
+                                    "type": "Number",
+                                    "value": "1"
+                                },
+                                "type": "Assignment"
+                            },
+                            {
+                                "lhs": "s",
+                                "rhs": {
+                                    "type": "Number",
+                                    "value": "3"
+                                },
+                                "type": "Assignment"
+                            }
+                        ],
+                        "type": "Block"
+                    },
+                    "type": "IfStatement"
+                },
+                {
+                    "type": "Declaration",
+                    "variables": [
+                        {
+                            "init": {
+                                "lhs": {
+                                    "type": "Identifier",
+                                    "value": "b"
+                                },
+                                "op": "+",
+                                "rhs": {
+                                    "type": "Identifier",
+                                    "value": "a"
+                                },
+                                "type": "BinaryExpr"
+                            },
+                            "name": "g"
+                        }
+                    ]
+                },
+                {
+                    "lhs": "s",
+                    "rhs": {
+                        "lhs": {
+                            "type": "Identifier",
+                            "value": "a"
+                        },
+                        "op": "-",
+                        "rhs": {
+                            "type": "Identifier",
+                            "value": "b"
+                        },
+                        "type": "BinaryExpr"
+                    },
+                    "type": "Assignment"
+                }
+            ],
+            "type": "Block"
+        },
+        "type": "IfStatement"
+    },
+    {
+        "condition": {
+            "lhs": {
+                "type": "Identifier",
+                "value": "z"
+            },
+            "op": "==",
+            "rhs": {
+                "type": "Number",
+                "value": "11"
+            },
+            "type": "RelationalExpr"
+        },
+        "then": {
+            "statements": [
+                {
+                    "lhs": "s",
+                    "rhs": {
+                        "type": "Number",
+                        "value": "55"
+                    },
+                    "type": "Assignment"
+                }
+            ],
+            "type": "Block"
+        },
+        "type": "IfStatement"
+    }
+]

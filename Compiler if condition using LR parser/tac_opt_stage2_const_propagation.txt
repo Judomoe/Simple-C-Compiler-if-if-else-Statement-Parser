@@ -1,0 +1,23 @@
+a = 3.000000
+b = 4.000000
+z = 11.000000
+s = 7.000000
+jk = 66.700000
+mm = 16.000000
+ifFalse 3.000000 > 4.000000 goto L_else_0
+ifFalse 4.000000 > 5.000000 goto L_else_1
+s = 1.000000
+s = 3.000000
+goto L_endif_1
+L_else_1:
+s = 2.000000
+L_endif_1:
+g = 7.000000
+s = -1.000000
+goto L_endif_0
+L_else_0:
+s = 12.000000
+L_endif_0:
+ifFalse 11.000000 == 11.000000 goto L_else_2
+s = 55.000000
+L_else_2:

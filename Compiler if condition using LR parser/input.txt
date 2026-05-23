@@ -1,0 +1,22 @@
+int a=3,b=4;
+int z=1+2*3+4;
+int s=a+b;
+float jk=66.7;
+sasa mm=mazen mazen 4;
+if(a>b){
+    if(4>5) {
+        s=1;
+        s=3;
+    }
+    else{
+        s=2;
+    }
+    int g=b+a;
+    s=a-b;
+}
+else{
+    s=a*b;
+}
+if(z==11){
+    s=55;
+}

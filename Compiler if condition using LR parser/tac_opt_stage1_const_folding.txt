@@ -1,0 +1,27 @@
+a = 3.000000
+b = 4.000000
+z = 11.000000
+t0 = a + b
+s = t0
+jk = 66.700000
+mm = 16.000000
+ifFalse a > b goto L_else_1
+ifFalse 4.000000 > 5.000000 goto L_else_2
+s = 1.000000
+s = 3.000000
+goto L_endif_2
+L_else_2:
+s = 2.000000
+L_endif_2:
+t3 = b + a
+g = t3
+t4 = a - b
+s = t4
+goto L_endif_1
+L_else_1:
+t5 = a * b
+s = t5
+L_endif_1:
+ifFalse z == 11.000000 goto L_else_6
+s = 55.000000
+L_else_6:
